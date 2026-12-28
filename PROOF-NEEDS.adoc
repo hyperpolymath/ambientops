@@ -2,9 +2,9 @@
 
 === Current state
 
-* `+src/abi/Types.idr+` (194 lines) — System operations types
-* `+src/abi/Layout.idr+` (177 lines) — Memory layout
-* `+src/abi/Foreign.idr+` (217 lines) — FFI declarations
+* `+src/abi/Abi/Types.idr+` (159 lines) — the project template's result codes, handle and C type sizes
+* `+src/abi/Abi/Layout.idr+` (127 lines) — the template's struct-layout statements, one example proved
+* `+src/abi/Abi/Foreign.idr+` (110 lines) — the template's six FFI declarations
 * No dangerous patterns in ABI layer
 * 109K lines; includes emergency-room, session-sentinel, and system
 management tools
