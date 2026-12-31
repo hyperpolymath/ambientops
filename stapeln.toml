@@ -239,7 +239,7 @@ cmd = ["start"]
 user = "har"
 expose = [4050, 4369]
 healthcheck = { cmd = ["curl", "-sf", "http://localhost:4050/health"], interval = "30s", timeout = "10s", start-period = "5s", retries = 3 }
-env = { RELEASE_COOKIE = "har_cluster_cookie", RELEASE_NODE = "har@127.0.0.1", PHX_HOST = "localhost", PHX_SERVER = "true", PORT = "4050" }
+env = { RELEASE_NODE = "har@127.0.0.1", PHX_HOST = "localhost", PHX_SERVER = "true", PORT = "4050" }
 labels = { "org.opencontainers.image.title" = "Hybrid Automation Router", "org.opencontainers.image.description" = "BGP-like routing engine for infrastructure-as-code", "org.opencontainers.image.source" = "https://github.com/hyperpolymath/ambientops", "org.opencontainers.image.licenses" = "MPL-2.0" }
 
 # ══════════════════════════════════════════════════════════════════

@@ -22,12 +22,12 @@ services:
     hostname: har-node1
     environment:
       - RELEASE_NODE=har@har-node1
-      - RELEASE_COOKIE=${HAR_COOKIE:-har_secure_cookie_change_me}
+      - RELEASE_COOKIE=${HAR_COOKIE:?set HAR_COOKIE to a long random value}
       - HAR_CLUSTER_NODES=har@har-node2,har@har-node3
       - PHX_HOST=${PHX_HOST:-localhost}
       - PHX_SERVER=true
       - PORT=4050
-      - SECRET_KEY_BASE=${SECRET_KEY_BASE:-generate_with_mix_phx_gen_secret}
+      - SECRET_KEY_BASE=${SECRET_KEY_BASE:?generate one with mix phx.gen.secret}
     ports:
       - "4050:4050"    # Web interface
       - "4369:4369"    # EPMD
@@ -64,7 +64,7 @@ services:
     hostname: har-node2
     environment:
       - RELEASE_NODE=har@har-node2
-      - RELEASE_COOKIE=${HAR_COOKIE:-har_secure_cookie_change_me}
+      - RELEASE_COOKIE=${HAR_COOKIE:?set HAR_COOKIE to a long random value}
       - HAR_CLUSTER_NODES=har@har-node1,har@har-node3
       - PHX_SERVER=true
       - PORT=4050
@@ -94,7 +94,7 @@ services:
     hostname: har-node3
     environment:
       - RELEASE_NODE=har@har-node3
-      - RELEASE_COOKIE=${HAR_COOKIE:-har_secure_cookie_change_me}
+      - RELEASE_COOKIE=${HAR_COOKIE:?set HAR_COOKIE to a long random value}
       - HAR_CLUSTER_NODES=har@har-node1,har@har-node2
       - PHX_SERVER=true
       - PORT=4050
