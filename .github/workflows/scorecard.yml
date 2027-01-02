@@ -13,10 +13,10 @@ permissions:
 
 jobs:
   analysis:
-    uses: hyperpolymath/standards/.github/workflows/scorecard-reusable.yml@092dedada188f56c5915f74a5fd40aac093742c3
+    uses: metadatastician/standards/.github/workflows/scorecard-reusable.yml@a40e94e9e624f7c3737484d6bb34a01c93801783
     permissions:
       actions: read
       contents: read
       security-events: write
       id-token: write
-    secrets: inherit
+    # No secrets passed: reusable declares none; inherit would forward all (Sonar S7635).
