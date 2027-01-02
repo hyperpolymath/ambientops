@@ -1,0 +1,43 @@
+# Idris2 proof manifest, read by scripts/check-proofs.sh idris2
+# Format: <source-root>|<module-relative-to-source-root>|gated|quarantine|<note>
+# gated = must compile. quarantine = known-broken, must keep failing.
+# Every .idr file under a source root named here must be listed.
+ambulances/disk/src/abi|Abi/Foreign.idr|gated|
+ambulances/disk/src/abi|Abi/Layout.idr|gated|
+ambulances/disk/src/abi|Abi/Types.idr|gated|
+broad-spectrum/src/abi|Abi/Foreign.idr|gated|
+broad-spectrum/src/abi|Abi/Layout.idr|gated|
+broad-spectrum/src/abi|Abi/Types.idr|gated|
+cicada/src/abi|Abi/Foreign.idr|gated|
+cicada/src/abi|Abi/Layout.idr|gated|
+cicada/src/abi|Abi/Types.idr|gated|
+composer/src/abi|Abi/Foreign.idr|gated|
+composer/src/abi|Abi/Layout.idr|gated|
+composer/src/abi|Abi/Types.idr|gated|
+emergency-button/src/abi|Abi/Foreign.idr|gated|
+emergency-button/src/abi|Abi/Layout.idr|gated|
+emergency-button/src/abi|Abi/Types.idr|gated|
+emergency-room/src/abi|Abi/Foreign.idr|gated|
+emergency-room/src/abi|Abi/Layout.idr|gated|
+emergency-room/src/abi|Abi/Types.idr|gated|
+ffi/fuse/src/abi|Abi/Foreign.idr|gated|
+ffi/fuse/src/abi|Abi/Layout.idr|gated|
+ffi/fuse/src/abi|Abi/Types.idr|gated|
+ffi/systemd/src/abi|Abi/Foreign.idr|gated|
+ffi/systemd/src/abi|Abi/Layout.idr|gated|
+ffi/systemd/src/abi|Abi/Types.idr|gated|
+observatory/src/abi|Abi/Foreign.idr|gated|
+observatory/src/abi|Abi/Layout.idr|gated|
+observatory/src/abi|Abi/Types.idr|gated|
+src/abi|Abi/Foreign.idr|gated|
+src/abi|Abi/Layout.idr|gated|
+src/abi|Abi/Types.idr|gated|
+total-recall/src/abi|Abi/Foreign.idr|gated|
+total-recall/src/abi|Abi/Layout.idr|gated|
+total-recall/src/abi|Abi/Types.idr|gated|
+total-update/src/abi|Abi/Foreign.idr|gated|
+total-update/src/abi|Abi/Layout.idr|gated|
+total-update/src/abi|Abi/Types.idr|gated|
+traffic-conditioner/src/abi|Abi/Foreign.idr|gated|
+traffic-conditioner/src/abi|Abi/Layout.idr|gated|
+traffic-conditioner/src/abi|Abi/Types.idr|gated|

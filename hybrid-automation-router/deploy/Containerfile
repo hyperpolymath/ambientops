@@ -83,8 +83,8 @@ HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
     CMD curl -f http://localhost:4050/health || exit 1
 
 # Environment
-ENV RELEASE_COOKIE=har_cluster_cookie \
-    RELEASE_NODE=har@127.0.0.1 \
+# RELEASE_COOKIE is supplied at deploy time, never here.
+ENV RELEASE_NODE=har@127.0.0.1 \
     PHX_HOST=localhost \
     PHX_SERVER=true \
     PORT=4050
